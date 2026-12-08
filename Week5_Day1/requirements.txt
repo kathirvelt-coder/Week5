@@ -1,0 +1,9 @@
+PyMuPDF
+pdf2image
+pytesseract
+Pillow
+python-docx
+pandas
+openpyxl
+beautifulsoup4
+requests
