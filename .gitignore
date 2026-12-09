@@ -19,3 +19,6 @@ output/chroma_db/
 
 # Logs
 *.log
+# Week5 Day 3 generated files
+Week5_Day3/chroma_db_enterprise/
+Week5_Day3/index_registry.json

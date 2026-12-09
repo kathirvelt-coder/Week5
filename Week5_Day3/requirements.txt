@@ -1,0 +1,10 @@
+
+requests
+PyMuPDF
+pandas
+python-docx
+beautifulsoup4
+openpyxl
+chromadb
+sentence-transformers
+rank-bm25
