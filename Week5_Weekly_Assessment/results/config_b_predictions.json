@@ -1,0 +1,422 @@
+[
+    {
+        "question": "How many casual leave days does an eligible employee receive each calendar year?",
+        "answer": "An eligible employee receives 12 casual leave days each calendar year. They can request up to 5 consecutive casual leave days in a single application.",
+        "ground_truth": "Eligible employees receive 12 casual leave days per calendar year.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 3"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 3"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Table 1, Row 2"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 4"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Table 1, Row 3"
+            }
+        ]
+    },
+    {
+        "question": "What is the maximum number of consecutive casual leave days allowed in one application?",
+        "answer": "The maximum number of consecutive casual leave days allowed in one application is 5.",
+        "ground_truth": "An employee may use up to five consecutive casual leave days in a single application.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 4"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Table 1, Row 3"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 3"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 3"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Table 1, Row 2"
+            }
+        ]
+    },
+    {
+        "question": "Who should an employee inform about an unexpected absence?",
+        "answer": "An employee should inform their reporting manager about an unexpected absence as soon as reasonably practical and complete the required leave request after returning.",
+        "ground_truth": "The employee should inform the reporting manager as soon as reasonably practical.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 3"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 2"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "scanned_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 5"
+            }
+        ]
+    },
+    {
+        "question": "What are the standard office working hours?",
+        "answer": "The standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday.",
+        "ground_truth": "The standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a different schedule has been approved.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 4"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 7"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Table 1, Row 4"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 6"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 1"
+            }
+        ]
+    },
+    {
+        "question": "Can an employee record attendance on behalf of another person?",
+        "answer": "Employees should not record attendance on behalf of another person.",
+        "ground_truth": "No. Employees should not record attendance on behalf of another person.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 4"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 2"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 9"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 10"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 1"
+            }
+        ]
+    },
+    {
+        "question": "How should employees report harassment or bullying concerns?",
+        "answer": "Employees should report harassment, bullying, discrimination, intimidation, and threatening behavior to a manager or Human Resources.",
+        "ground_truth": "Concerns should be reported to a manager or Human Resources.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 5"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 9"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 2"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 12"
+            },
+            {
+                "file_name": "scanned_policy.pdf",
+                "page_or_section": "Page 1"
+            }
+        ]
+    },
+    {
+        "question": "Are employees allowed to share their passwords with colleagues?",
+        "answer": "The context provided does not contain information about whether employees are allowed to share their passwords with colleagues.",
+        "ground_truth": "No. Passwords must not be shared.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 6"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 5"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 5"
+            },
+            {
+                "file_name": "scanned_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 4"
+            }
+        ]
+    },
+    {
+        "question": "What should an employee do if a company laptop is lost or damaged?",
+        "answer": "If a company laptop is lost or damaged, an employee should report the loss or damage promptly. The organization's asset return process should be followed when the asset is no longer required. Employees should take reasonable care of the assigned assets and notify management about any issues that affect work.",
+        "ground_truth": "Loss or damage to company equipment should be reported promptly.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 7"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 8"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "scanned_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 4"
+            }
+        ]
+    },
+    {
+        "question": "Who must approve a remote work arrangement?",
+        "answer": "The remote work arrangement must be approved by the employee's manager.",
+        "ground_truth": "Remote work arrangements must be approved by the employee's manager.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 8"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 6"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 9"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 4"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 2"
+            }
+        ]
+    },
+    {
+        "question": "What should employees do when they notice a workplace safety hazard?",
+        "answer": "When employees notice a workplace safety hazard, they should follow workplace safety instructions and report the hazard, accident, or unsafe condition without delay.",
+        "ground_truth": "Employees should report hazards, accidents, or unsafe conditions without delay.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 9"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "scanned_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 5"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 2"
+            }
+        ]
+    },
+    {
+        "question": "What is the purpose of performance feedback?",
+        "answer": "The purpose of performance feedback is to provide specific, respectful, and focused information on work outcomes and practical improvement, discussed and discussed at appropriate intervals between managers and employees.",
+        "ground_truth": "Performance feedback should be specific, respectful, and focused on work outcomes and practical improvement.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 10"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 12"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 2"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 9"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 5"
+            }
+        ]
+    },
+    {
+        "question": "When should business travel be approved?",
+        "answer": "Business travel should be approved before bookings are made, except in cases where an emergency process applies.",
+        "ground_truth": "Business travel must be approved before bookings are made, except where an emergency process applies.",
+        "answerable": true,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 11"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 6"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 7"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 9"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 1"
+            }
+        ]
+    },
+    {
+        "question": "How many days of paid maternity leave does the handbook provide?",
+        "answer": "The handbook provides a maximum of 5 consecutive casual leave days per request. It does not specify the number of paid maternity leave days.",
+        "ground_truth": "The handbook does not provide information about maternity leave duration.",
+        "answerable": false,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 3"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 4"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Table 1, Row 2"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 3"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Table 1, Row 3"
+            }
+        ]
+    },
+    {
+        "question": "On which date is the monthly salary paid?",
+        "answer": "The context provided does not contain any information about when the monthly salary is paid.",
+        "ground_truth": "The handbook does not specify a monthly salary payment date.",
+        "answerable": false,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 4"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 10"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 11"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Table 1, Row 2"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 3"
+            }
+        ]
+    },
+    {
+        "question": "How long is the employee probation period?",
+        "answer": "The information about the length of the employee probation period is not available in the provided context.",
+        "ground_truth": "The handbook does not specify an employee probation period.",
+        "answerable": false,
+        "sources": [
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 3"
+            },
+            {
+                "file_name": "hr_handbook.docx",
+                "page_or_section": "Paragraph 1"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "scanned_policy.pdf",
+                "page_or_section": "Page 1"
+            },
+            {
+                "file_name": "day1_policy.pdf",
+                "page_or_section": "Page 2"
+            }
+        ]
+    }
+]

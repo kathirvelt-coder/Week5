@@ -1,0 +1,82 @@
+[
+  {
+    "user_input":"How many casual leave days are employees entitled to per year?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han",
+      "Source: large_policy.pdf, Page\/Section: Page 51\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han",
+      "Source: large_policy.pdf, Page\/Section: Page 63\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han",
+      "Source: large_policy.pdf, Page\/Section: Page 75\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han",
+      "Source: large_policy.pdf, Page\/Section: Page 87\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han"
+    ],
+    "response":"12 casual leave days per calendar year.",
+    "reference":"Employees are entitled to 12 casual leave days per year.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9345386595,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is the maximum number of consecutive casual leave days allowed?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han",
+      "Source: large_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han",
+      "Source: large_policy.pdf, Page\/Section: Page 63\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han",
+      "Source: large_policy.pdf, Page\/Section: Page 75\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han",
+      "Source: large_policy.pdf, Page\/Section: Page 87\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Han"
+    ],
+    "response":"Five consecutive casual leave days are allowed.",
+    "reference":"Employees can take a maximum of 5 consecutive casual leave days per application.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9110510356,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Whom should employees notify if they are unexpectedly absent?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day2_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 28\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 40\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 64\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4"
+    ],
+    "response":"Employees should notify their manager if they are unexpectedly absent.",
+    "reference":"Employees should notify their reporting manager as soon as possible.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8130962576,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What are the regular office working hours?",
+    "retrieved_contexts":[
+      "Source: day2_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 16\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 40\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 52\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 88\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4"
+    ],
+    "response":"9:00 AM to 5:00 PM, Monday through Friday.",
+    "reference":"Regular office working hours are 9 AM to 5 PM, Monday through Friday.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.5965896386,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What should an employee do if they expect to arrive late?",
+    "retrieved_contexts":[
+      "Source: large_policy.pdf, Page\/Section: Page 316\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 136\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day2_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 28\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4"
+    ],
+    "response":"Employees should notify their manager if they expect to be late or absent.",
+    "reference":"The employee should notify their manager if they expect to be late.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8450571806,
+    "context_precision":1.0,
+    "context_recall":1.0
+  }
+]

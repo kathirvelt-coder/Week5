@@ -1,0 +1,82 @@
+[
+  {
+    "user_input":"How many casual leave days are employees entitled to per year?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: leaves.csv, Page\/Section: Row 5\nRecord type: leaves\nLeave Id: 5\nEmp Id: 105\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 2\nRemaining Days: 10\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 3\nRecord type: leaves\nLeave Id: 3\nEmp Id: 103\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 6\nRemaining Days: 6\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 7\nRecord type: leaves\nLeave Id: 7\nEmp Id: 107\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 8\nRemaining Days: 4\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 9\nRecord type: leaves\nLeave Id: 9\nEmp Id: 109\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 3\nRemaining Days: 9\nStatus: Approved"
+    ],
+    "response":"Employees are entitled to 12 casual leave days per calendar year.",
+    "reference":"Employees are entitled to 12 casual leave days per year.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9222291728,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is the maximum number of consecutive casual leave days allowed?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: leaves.csv, Page\/Section: Row 3\nRecord type: leaves\nLeave Id: 3\nEmp Id: 103\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 6\nRemaining Days: 6\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 5\nRecord type: leaves\nLeave Id: 5\nEmp Id: 105\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 2\nRemaining Days: 10\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 9\nRecord type: leaves\nLeave Id: 9\nEmp Id: 109\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 3\nRemaining Days: 9\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 7\nRecord type: leaves\nLeave Id: 7\nEmp Id: 107\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 8\nRemaining Days: 4\nStatus: Approved"
+    ],
+    "response":"The maximum number of consecutive casual leave days allowed is up to five.",
+    "reference":"Employees can take a maximum of 5 consecutive casual leave days per application.",
+    "faithfulness":1.0,
+    "answer_relevancy":1.0,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Whom should employees notify if they are unexpectedly absent?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day1_policy.pdf, Page\/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook \u2022 Page 6",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: large_policy.pdf, Page\/Section: Page 65\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager or Human Resources.\nEmployees should use professional language in meetings, email, messaging platforms, and other\nworkplace communications.\nSample Policy Handbook \u2022 Page 5"
+    ],
+    "response":"Employees should notify the reporting manager as soon as reasonably practical if they are unexpectedly absent. After returning, they should complete the required leave request.",
+    "reference":"Employees should notify their reporting manager as soon as possible.",
+    "faithfulness":0.5,
+    "answer_relevancy":0.764567925,
+    "context_precision":0.9166666666,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What are the regular office working hours?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: day1_policy.pdf, Page\/Section: Page 5\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager or Human Resources.\nEmployees should use professional language in meetings, email, messaging platforms, and other\nworkplace communications.\nSample Policy Handbook \u2022 Page 5",
+      "Source: day1_policy.pdf, Page\/Section: Page 8\nRemote Work\nRemote work arrangements must be approved by the employee's manager and follow the team's\ncommunication and availability expectations.\nEmployees working remotely should maintain a suitable work environment, protect company\ninformation, and attend scheduled meetings.\nAny connectivity or equipment issue that affects work should be communicated to the manager as\nearly as possible.\nSample Policy Handbook \u2022 Page 8"
+    ],
+    "response":"The standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday.",
+    "reference":"Regular office working hours are 9 AM to 5 PM, Monday through Friday.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9609348088,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What should an employee do if they expect to arrive late?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day1_policy.pdf, Page\/Section: Page 2\nEmployment Guidelines\nEmployees are expected to perform their duties carefully, honestly, and professionally. Each\nemployee should understand the responsibilities described in their role profile.\nManagers should communicate work expectations, provide reasonable guidance, and review\nprogress regularly. Employees should raise concerns early so that they can be addressed\nconstructively.\nAny changes to employment details should be communicated through the Human Resources\nteam.\nSample Policy Handbook \u2022 Page 2",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: day1_policy.pdf, Page\/Section: Page 8\nRemote Work\nRemote work arrangements must be approved by the employee's manager and follow the team's\ncommunication and availability expectations.\nEmployees working remotely should maintain a suitable work environment, protect company\ninformation, and attend scheduled meetings.\nAny connectivity or equipment issue that affects work should be communicated to the manager as\nearly as possible.\nSample Policy Handbook \u2022 Page 8"
+    ],
+    "response":"If an employee expects to arrive late, they should notify their manager.",
+    "reference":"The employee should notify their manager if they expect to be late.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9856413395,
+    "context_precision":0.75,
+    "context_recall":1.0
+  }
+]

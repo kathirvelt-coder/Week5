@@ -1,0 +1,422 @@
+[
+  {
+    "user_input":"How many casual leave days are employees entitled to per year?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: leaves.csv, Page\/Section: Row 5\nRecord type: leaves\nLeave Id: 5\nEmp Id: 105\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 2\nRemaining Days: 10\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 3\nRecord type: leaves\nLeave Id: 3\nEmp Id: 103\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 6\nRemaining Days: 6\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 7\nRecord type: leaves\nLeave Id: 7\nEmp Id: 107\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 8\nRemaining Days: 4\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 9\nRecord type: leaves\nLeave Id: 9\nEmp Id: 109\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 3\nRemaining Days: 9\nStatus: Approved"
+    ],
+    "response":"Employees are entitled to 12 casual leave days per calendar year.",
+    "reference":"Employees are entitled to 12 casual leave days per year.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9286995327,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is the maximum number of consecutive casual leave days allowed?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: leaves.csv, Page\/Section: Row 3\nRecord type: leaves\nLeave Id: 3\nEmp Id: 103\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 6\nRemaining Days: 6\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 5\nRecord type: leaves\nLeave Id: 5\nEmp Id: 105\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 2\nRemaining Days: 10\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 9\nRecord type: leaves\nLeave Id: 9\nEmp Id: 109\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 3\nRemaining Days: 9\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 7\nRecord type: leaves\nLeave Id: 7\nEmp Id: 107\nLeave Type: Casual Leave\nTotal Days: 12\nUsed Days: 8\nRemaining Days: 4\nStatus: Approved"
+    ],
+    "response":"The maximum number of consecutive casual leave days allowed is up to five.",
+    "reference":"Employees can take a maximum of 5 consecutive casual leave days per application.",
+    "faithfulness":1.0,
+    "answer_relevancy":1.0,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Whom should employees notify if they are unexpectedly absent?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day1_policy.pdf, Page\/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook \u2022 Page 6",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: large_policy.pdf, Page\/Section: Page 65\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager or Human Resources.\nEmployees should use professional language in meetings, email, messaging platforms, and other\nworkplace communications.\nSample Policy Handbook \u2022 Page 5"
+    ],
+    "response":"Employees should notify the reporting manager as soon as reasonably practical if they are unexpectedly absent. After returning, they should complete the required leave request.",
+    "reference":"Employees should notify their reporting manager as soon as possible.",
+    "faithfulness":0.5,
+    "answer_relevancy":0.816355218,
+    "context_precision":0.9166666666,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What are the regular office working hours?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: day1_policy.pdf, Page\/Section: Page 5\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager or Human Resources.\nEmployees should use professional language in meetings, email, messaging platforms, and other\nworkplace communications.\nSample Policy Handbook \u2022 Page 5",
+      "Source: day1_policy.pdf, Page\/Section: Page 8\nRemote Work\nRemote work arrangements must be approved by the employee's manager and follow the team's\ncommunication and availability expectations.\nEmployees working remotely should maintain a suitable work environment, protect company\ninformation, and attend scheduled meetings.\nAny connectivity or equipment issue that affects work should be communicated to the manager as\nearly as possible.\nSample Policy Handbook \u2022 Page 8"
+    ],
+    "response":"The standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday.",
+    "reference":"Regular office working hours are 9 AM to 5 PM, Monday through Friday.",
+    "faithfulness":0.6666666667,
+    "answer_relevancy":0.9609348088,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What should an employee do if they expect to arrive late?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day1_policy.pdf, Page\/Section: Page 2\nEmployment Guidelines\nEmployees are expected to perform their duties carefully, honestly, and professionally. Each\nemployee should understand the responsibilities described in their role profile.\nManagers should communicate work expectations, provide reasonable guidance, and review\nprogress regularly. Employees should raise concerns early so that they can be addressed\nconstructively.\nAny changes to employment details should be communicated through the Human Resources\nteam.\nSample Policy Handbook \u2022 Page 2",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: day1_policy.pdf, Page\/Section: Page 8\nRemote Work\nRemote work arrangements must be approved by the employee's manager and follow the team's\ncommunication and availability expectations.\nEmployees working remotely should maintain a suitable work environment, protect company\ninformation, and attend scheduled meetings.\nAny connectivity or equipment issue that affects work should be communicated to the manager as\nearly as possible.\nSample Policy Handbook \u2022 Page 8"
+    ],
+    "response":"If an employee expects to arrive late, they should notify their manager.",
+    "reference":"The employee should notify their manager if they expect to be late.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9784620093,
+    "context_precision":0.75,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Can an employee record attendance on behalf of another person?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 65\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager or Human Resources.\nEmployees should use professional language in meetings, email, messaging platforms, and other\nworkplace communications.\nSample Policy Handbook \u2022 Page 5",
+      "Source: day1_policy.pdf, Page\/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook \u2022 Page 6",
+      "Source: day1_policy.pdf, Page\/Section: Page 12\nAcknowledgement and Review\nEmployees are responsible for reading and following the policies that apply to their roles.\nQuestions about interpretation or application should be directed to the reporting manager or\nHuman Resources.\nThis sample handbook is provided for software training and PDF extraction practice. It is not an\nofficial legal or employment policy.\nSample Policy Handbook \u2022 Page 12",
+      "Source: day1_policy.pdf, Page\/Section: Page 7\nEquipment and Assets\nCompany equipment must be used responsibly and primarily for authorized business activities.\nEmployees should take reasonable care of laptops, phones, access cards, documents, and other\nassigned assets. Loss or damage should be reported promptly.\nWhen employment ends or an asset is no longer required, it must be returned according to the\norganization's asset return process.\nSample Policy Handbook \u2022 Page 7"
+    ],
+    "response":"Employees should not record attendance on behalf of another person. This information is found on Page 4 of the day1_policy.pdf document.",
+    "reference":"No. Employees must not record attendance on behalf of another person.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.7985191385,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What types of workplace behavior are unacceptable?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 5\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager or Human Resources.\nEmployees should use professional language in meetings, email, messaging platforms, and other\nworkplace communications.\nSample Policy Handbook \u2022 Page 5",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: day2_policy.pdf, Page\/Section: Page 2\nEmployment Guidelines\nEmployees are expected to perform their duties carefully, honestly, and professionally. Each\nemployee should understand the responsibilities described in their role profile.\nManagers should communicate work expectations, provide reasonable guidance, and review\nprogress regularly. Employees should raise concerns early so that they can be addressed\nconstructively.\nAny changes to employment details should be communicated through the Human Resources\nteam.\nSample Policy Handbook \u2022 Page 2",
+      "Source: day1_policy.pdf, Page\/Section: Page 10\nPerformance and Learning\nManagers and employees should discuss goals, progress, and development needs at appropriate\nintervals.\nEmployees are encouraged to participate in relevant training and apply new skills to their work.\nPerformance feedback should be specific, respectful, and focused on work outcomes and\npractical improvement.\nSample Policy Handbook \u2022 Page 10",
+      "Source: day1_policy.pdf, Page\/Section: Page 1\nEmployee Policy Handbook\nSample digital PDF for Week 5 \u2013 Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support a safe, respectful, consistent, and productive working\nenvironment. Employees should read the handbook and ask their manager or Human Resources\nwhen clarification is needed.\nThe organization may update this handbook when business needs, operational practices, or\napplicable requirements change.\nSample Policy Handbook \u2022 Page 1"
+    ],
+    "response":"Harassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable in the workplace.",
+    "reference":"Harassment, bullying, discrimination, intimidation, and threatening behavior are unacceptable.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9742722788,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Whom can employees contact to report workplace harassment?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 5\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager or Human Resources.\nEmployees should use professional language in meetings, email, messaging platforms, and other\nworkplace communications.\nSample Policy Handbook \u2022 Page 5",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: day1_policy.pdf, Page\/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook \u2022 Page 6",
+      "Source: large_policy.pdf, Page\/Section: Page 48\nAcknowledgement and Review\nEmployees are responsible for reading and following the policies that apply to their roles.\nQuestions about interpretation or application should be directed to the reporting manager or\nHuman Resources.\nThis sample handbook is provided for software training and PDF extraction practice. It is not an\nofficial legal or employment policy.\nSample Policy Handbook \u2022 Page 12",
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3"
+    ],
+    "response":"Employees can contact a manager or Human Resources to report workplace harassment.",
+    "reference":"Employees can report workplace harassment to their manager or HR.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9125616439,
+    "context_precision":0.75,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Should employees share their passwords with colleagues?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook \u2022 Page 6",
+      "Source: day1_policy.pdf, Page\/Section: Page 5\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager or Human Resources.\nEmployees should use professional language in meetings, email, messaging platforms, and other\nworkplace communications.\nSample Policy Handbook \u2022 Page 5",
+      "Source: day1_policy.pdf, Page\/Section: Page 8\nRemote Work\nRemote work arrangements must be approved by the employee's manager and follow the team's\ncommunication and availability expectations.\nEmployees working remotely should maintain a suitable work environment, protect company\ninformation, and attend scheduled meetings.\nAny connectivity or equipment issue that affects work should be communicated to the manager as\nearly as possible.\nSample Policy Handbook \u2022 Page 8",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4"
+    ],
+    "response":"I don't know",
+    "reference":"No. Employees must not share their passwords.",
+    "faithfulness":0.0,
+    "answer_relevancy":0.0,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What should employees do when leaving their devices unattended?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook \u2022 Page 6",
+      "Source: day1_policy.pdf, Page\/Section: Page 9\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remain accessible.\nEmployees should take reasonable breaks and follow ergonomic guidance when using computers\nfor extended periods.\nSample Policy Handbook \u2022 Page 9",
+      "Source: day1_policy.pdf, Page\/Section: Page 7\nEquipment and Assets\nCompany equipment must be used responsibly and primarily for authorized business activities.\nEmployees should take reasonable care of laptops, phones, access cards, documents, and other\nassigned assets. Loss or damage should be reported promptly.\nWhen employment ends or an asset is no longer required, it must be returned according to the\norganization's asset return process.\nSample Policy Handbook \u2022 Page 7",
+      "Source: day1_policy.pdf, Page\/Section: Page 8\nRemote Work\nRemote work arrangements must be approved by the employee's manager and follow the team's\ncommunication and availability expectations.\nEmployees working remotely should maintain a suitable work environment, protect company\ninformation, and attend scheduled meetings.\nAny connectivity or equipment issue that affects work should be communicated to the manager as\nearly as possible.\nSample Policy Handbook \u2022 Page 8",
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3"
+    ],
+    "response":"Employees should lock their devices when they are unattended.",
+    "reference":"Employees should lock unattended devices.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.806649594,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is the company's official annual bonus percentage?",
+    "retrieved_contexts":[
+      "Source: leaves.csv, Page\/Section: Row 4\nRecord type: leaves\nLeave Id: 4\nEmp Id: 104\nLeave Type: Annual Leave\nTotal Days: 15\nUsed Days: 5\nRemaining Days: 10\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 8\nRecord type: leaves\nLeave Id: 8\nEmp Id: 108\nLeave Type: Annual Leave\nTotal Days: 15\nUsed Days: 7\nRemaining Days: 8\nStatus: Approved",
+      "Source: employees.csv, Page\/Section: Row 4\nRecord type: employees\nEmp Id: 104\nName: Divya Nair\nDepartment: IT\nDesignation: Senior Developer\nSalary: 65000\nJoining Date: 2020-03-12",
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: employees.csv, Page\/Section: Row 3\nRecord type: employees\nEmp Id: 103\nName: Rahul Verma\nDepartment: Finance\nDesignation: Accountant\nSalary: 42000\nJoining Date: 2021-09-20"
+    ],
+    "response":"I don't know",
+    "reference":"I don't know",
+    "faithfulness":0.0,
+    "answer_relevancy":0.0,
+    "context_precision":0.0,
+    "context_recall":0.0
+  },
+  {
+    "user_input":"What is the exact company office street address?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: day1_policy.pdf, Page\/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook \u2022 Page 6",
+      "Source: employees.csv, Page\/Section: Row 7\nRecord type: employees\nEmp Id: 107\nName: Suresh Babu\nDepartment: Finance\nDesignation: Financial Analyst\nSalary: 50000\nJoining Date: 2022-11-05",
+      "Source: employees.csv, Page\/Section: Row 5\nRecord type: employees\nEmp Id: 105\nName: Karthik Raj\nDepartment: Sales\nDesignation: Sales Executive\nSalary: 35000\nJoining Date: 2024-02-01",
+      "Source: employees.csv, Page\/Section: Row 8\nRecord type: employees\nEmp Id: 108\nName: Nisha Patel\nDepartment: IT\nDesignation: Data Analyst\nSalary: 48000\nJoining Date: 2023-08-21"
+    ],
+    "response":"I don't know",
+    "reference":"I don't know",
+    "faithfulness":0.0,
+    "answer_relevancy":0.0,
+    "context_precision":0.0,
+    "context_recall":0.0
+  },
+  {
+    "user_input":"How many paid festival holidays are provided each year?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: leaves.csv, Page\/Section: Row 4\nRecord type: leaves\nLeave Id: 4\nEmp Id: 104\nLeave Type: Annual Leave\nTotal Days: 15\nUsed Days: 5\nRemaining Days: 10\nStatus: Approved",
+      "Source: leaves.csv, Page\/Section: Row 8\nRecord type: leaves\nLeave Id: 8\nEmp Id: 108\nLeave Type: Annual Leave\nTotal Days: 15\nUsed Days: 7\nRemaining Days: 8\nStatus: Approved",
+      "Source: employees.csv, Page\/Section: Row 5\nRecord type: employees\nEmp Id: 105\nName: Karthik Raj\nDepartment: Sales\nDesignation: Sales Executive\nSalary: 35000\nJoining Date: 2024-02-01",
+      "Source: employees.csv, Page\/Section: Row 9\nRecord type: employees\nEmp Id: 109\nName: Vijay Kumar\nDepartment: Sales\nDesignation: Sales Manager\nSalary: 62000\nJoining Date: 2018-04-09"
+    ],
+    "response":"I don't know",
+    "reference":"I don't know",
+    "faithfulness":0.0,
+    "answer_relevancy":0.0,
+    "context_precision":0.0,
+    "context_recall":0.0
+  },
+  {
+    "user_input":"What is the company's official employee promotion percentage?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 12\nAcknowledgement and Review\nEmployees are responsible for reading and following the policies that apply to their roles.\nQuestions about interpretation or application should be directed to the reporting manager or\nHuman Resources.\nThis sample handbook is provided for software training and PDF extraction practice. It is not an\nofficial legal or employment policy.\nSample Policy Handbook \u2022 Page 12",
+      "Source: employees.csv, Page\/Section: Row 5\nRecord type: employees\nEmp Id: 105\nName: Karthik Raj\nDepartment: Sales\nDesignation: Sales Executive\nSalary: 35000\nJoining Date: 2024-02-01",
+      "Source: employees.csv, Page\/Section: Row 2\nRecord type: employees\nEmp Id: 102\nName: Priya Sharma\nDepartment: HR\nDesignation: HR Executive\nSalary: 38000\nJoining Date: 2022-06-10",
+      "Source: employees.csv, Page\/Section: Row 4\nRecord type: employees\nEmp Id: 104\nName: Divya Nair\nDepartment: IT\nDesignation: Senior Developer\nSalary: 65000\nJoining Date: 2020-03-12",
+      "Source: employees.csv, Page\/Section: Row 9\nRecord type: employees\nEmp Id: 109\nName: Vijay Kumar\nDepartment: Sales\nDesignation: Sales Manager\nSalary: 62000\nJoining Date: 2018-04-09"
+    ],
+    "response":"I don't know",
+    "reference":"I don't know",
+    "faithfulness":0.0,
+    "answer_relevancy":0.0,
+    "context_precision":0.0,
+    "context_recall":0.0
+  },
+  {
+    "user_input":"What is the exact retirement age specified by the company?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\nshould be submitted to the reporting manager in advance whenever possible.\nFor an unexpected absence, the employee should inform the reporting manager as soon as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook \u2022 Page 3",
+      "Source: employees.csv, Page\/Section: Row 3\nRecord type: employees\nEmp Id: 103\nName: Rahul Verma\nDepartment: Finance\nDesignation: Accountant\nSalary: 42000\nJoining Date: 2021-09-20",
+      "Source: employees.csv, Page\/Section: Row 4\nRecord type: employees\nEmp Id: 104\nName: Divya Nair\nDepartment: IT\nDesignation: Senior Developer\nSalary: 65000\nJoining Date: 2020-03-12",
+      "Source: employees.csv, Page\/Section: Row 2\nRecord type: employees\nEmp Id: 102\nName: Priya Sharma\nDepartment: HR\nDesignation: HR Executive\nSalary: 38000\nJoining Date: 2022-06-10",
+      "Source: employees.csv, Page\/Section: Row 7\nRecord type: employees\nEmp Id: 107\nName: Suresh Babu\nDepartment: Finance\nDesignation: Financial Analyst\nSalary: 50000\nJoining Date: 2022-11-05"
+    ],
+    "response":"I don't know",
+    "reference":"I don't know",
+    "faithfulness":0.0,
+    "answer_relevancy":0.0,
+    "context_precision":0.0,
+    "context_recall":0.0
+  },
+  {
+    "user_input":"What is the designation of employee Arun Kumar?",
+    "retrieved_contexts":[
+      "{\"emp_id\": \"101\", \"name\": \"Arun Kumar\", \"department\": \"IT\", \"designation\": \"Software Engineer\", \"salary\": \"45000\", \"joining_date\": \"2023-01-15\"}"
+    ],
+    "response":"Arun Kumar is a Software Engineer.",
+    "reference":"Arun Kumar is a Software Engineer.",
+    "faithfulness":1.0,
+    "answer_relevancy":null,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Which department does Priya Sharma work in?",
+    "retrieved_contexts":[
+      "{\"emp_id\": \"102\", \"name\": \"Priya Sharma\", \"department\": \"HR\", \"designation\": \"HR Executive\", \"salary\": \"38000\", \"joining_date\": \"2022-06-10\"}"
+    ],
+    "response":"Priya Sharma works in the HR department.",
+    "reference":"Priya Sharma works in the HR department.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.7993759113,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is the salary of Divya Nair?",
+    "retrieved_contexts":[
+      "{\"emp_id\": \"104\", \"name\": \"Divya Nair\", \"department\": \"IT\", \"designation\": \"Senior Developer\", \"salary\": \"65000\", \"joining_date\": \"2020-03-12\"}"
+    ],
+    "response":"Divya Nair's salary is 65000.",
+    "reference":"Divya Nair's salary is 65000.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9766036279,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Who is the Finance department's Financial Analyst?",
+    "retrieved_contexts":[
+      "{\"emp_id\": \"107\", \"name\": \"Suresh Babu\", \"department\": \"Finance\", \"designation\": \"Financial Analyst\", \"salary\": \"50000\", \"joining_date\": \"2022-11-05\"}"
+    ],
+    "response":"Suresh Babu is the Financial Analyst in the Finance department.",
+    "reference":"Suresh Babu is the Financial Analyst in the Finance department.",
+    "faithfulness":0.0,
+    "answer_relevancy":0.9848260427,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"How many employees belong to the IT department?",
+    "retrieved_contexts":[
+      "[{\"emp_id\": \"101\", \"name\": \"Arun Kumar\", \"department\": \"IT\", \"designation\": \"Software Engineer\", \"salary\": \"45000\", \"joining_date\": \"2023-01-15\"}, {\"emp_id\": \"104\", \"name\": \"Divya Nair\", \"department\": \"IT\", \"designation\": \"Senior Developer\", \"salary\": \"65000\", \"joining_date\": \"2020-03-12\"}, {\"emp_id\": \"108\", \"name\": \"Nisha Patel\", \"department\": \"IT\", \"designation\": \"Data Analyst\", \"salary\": \"48000\", \"joining_date\": \"2023-08-21\"}, {\"emp_id\": \"110\", \"name\": \"Anitha Rao\", \"department\": \"IT\", \"designation\": \"QA Engineer\", \"salary\": \"44000\", \"joining_date\": \"2024-01-11\"}]"
+    ],
+    "response":"There are 4 employees in the IT department.",
+    "reference":"There are 4 employees in the IT department.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9203606931,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"How many casual leave days does employee 101 have remaining?",
+    "retrieved_contexts":[
+      "{\"leave_id\": \"1\", \"emp_id\": \"101\", \"leave_type\": \"Casual Leave\", \"total_days\": \"12\", \"used_days\": \"4\", \"remaining_days\": \"8\", \"status\": \"Approved\"}"
+    ],
+    "response":"Employee 101 has 8 casual leave days remaining.",
+    "reference":"Employee 101 has 8 casual leave days remaining.",
+    "faithfulness":0.0,
+    "answer_relevancy":1.0,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"How many annual leave days does employee 104 have remaining?",
+    "retrieved_contexts":[
+      "{\"leave_id\": \"4\", \"emp_id\": \"104\", \"leave_type\": \"Annual Leave\", \"total_days\": \"15\", \"used_days\": \"5\", \"remaining_days\": \"10\", \"status\": \"Approved\"}"
+    ],
+    "response":"Employee 104 has 10 annual leave days remaining.",
+    "reference":"Employee 104 has 10 annual leave days remaining.",
+    "faithfulness":1.0,
+    "answer_relevancy":1.0,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"How many sick leave days does employee 110 have remaining?",
+    "retrieved_contexts":[
+      "{\"leave_id\": \"10\", \"emp_id\": \"110\", \"leave_type\": \"Sick Leave\", \"total_days\": \"10\", \"used_days\": \"2\", \"remaining_days\": \"8\", \"status\": \"Approved\"}"
+    ],
+    "response":"Employee 110 has 8 sick leave days remaining.",
+    "reference":"Employee 110 has 8 sick leave days remaining.",
+    "faithfulness":1.0,
+    "answer_relevancy":1.0,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"How many employees work in the Finance department?",
+    "retrieved_contexts":[
+      "{\"success\": true, \"department\": \"Finance\", \"employee_count\": 2}"
+    ],
+    "response":"There are 2 employees in the Finance department.",
+    "reference":"There are 2 employees in the Finance department.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9239055598,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"How many employees work in the HR department?",
+    "retrieved_contexts":[
+      "{\"success\": true, \"department\": \"HR\", \"employee_count\": 2}"
+    ],
+    "response":"There are 2 employees in the HR department.",
+    "reference":"There are 2 employees in the HR department.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9802327372,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"How many employees work in the Sales department?",
+    "retrieved_contexts":[
+      "{\"success\": true, \"department\": \"Sales\", \"employee_count\": 2}"
+    ],
+    "response":"There are 2 employees in the Sales department.",
+    "reference":"There are 2 employees in the Sales department.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9743429508,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is employee 101's remaining casual leave balance?",
+    "retrieved_contexts":[
+      "{\"success\": true, \"employee_name\": \"Arun Kumar\", \"emp_id\": 101, \"leave_details\": [{\"leave_id\": 1, \"emp_id\": 101, \"leave_type\": \"Casual Leave\", \"total_days\": 12, \"used_days\": 4, \"remaining_days\": 8}]}"
+    ],
+    "response":"Employee 101 has 8 casual leave days remaining.",
+    "reference":"Employee 101 has 8 casual leave days remaining.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8583209376,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is employee 104's remaining annual leave balance?",
+    "retrieved_contexts":[
+      "{\"success\": true, \"employee_name\": \"Divya Nair\", \"emp_id\": 104, \"leave_details\": [{\"leave_id\": 4, \"emp_id\": 104, \"leave_type\": \"Annual Leave\", \"total_days\": 15, \"used_days\": 5, \"remaining_days\": 10}]}"
+    ],
+    "response":"Employee 104 has 10 annual leave days remaining.",
+    "reference":"Employee 104 has 10 annual leave days remaining.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.8733445239,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is Arun Kumar's net salary for November 2026?",
+    "retrieved_contexts":[
+      "{\"success\": true, \"payslip\": {\"emp_id\": 101, \"month\": \"November 2026\", \"basic_salary\": 45000, \"deductions\": 3000, \"net_salary\": 42000}}"
+    ],
+    "response":"Arun Kumar's net salary for November 2026 is 42000.",
+    "reference":"Arun Kumar's net salary for November 2026 is 42000.",
+    "faithfulness":0.0,
+    "answer_relevancy":1.0,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is Divya Nair's net salary for November 2026?",
+    "retrieved_contexts":[
+      "{\"success\": true, \"payslip\": {\"emp_id\": 104, \"month\": \"November 2026\", \"basic_salary\": 65000, \"deductions\": 5000, \"net_salary\": 60000}}"
+    ],
+    "response":"Divya Nair's net salary for November 2026 is 60000.",
+    "reference":"Divya Nair's net salary for November 2026 is 60000.",
+    "faithfulness":0.0,
+    "answer_relevancy":1.0,
+    "context_precision":0.9999999999,
+    "context_recall":1.0
+  }
+]

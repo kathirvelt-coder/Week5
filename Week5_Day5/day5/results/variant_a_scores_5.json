@@ -1,0 +1,82 @@
+[
+  {
+    "user_input":"How many casual leave days are employees entitled to per year?",
+    "retrieved_contexts":[
+      "Source: large_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page\/Section: Page 15\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page\/Section: Page 27\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page\/Section: Page 39\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page\/Section: Page 51\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns"
+    ],
+    "response":"12 casual leave days per calendar year.",
+    "reference":"Employees are entitled to 12 casual leave days per year.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9621477343,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What is the maximum number of consecutive casual leave days allowed?",
+    "retrieved_contexts":[
+      "Source: day1_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page\/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page\/Section: Page 15\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page\/Section: Page 27\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page\/Section: Page 51\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns"
+    ],
+    "response":"Five",
+    "reference":"Employees can take a maximum of 5 consecutive casual leave days per application.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.1774744055,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"Whom should employees notify if they are unexpectedly absent?",
+    "retrieved_contexts":[
+      "Source: large_policy.pdf, Page\/Section: Page 21\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai",
+      "Source: large_policy.pdf, Page\/Section: Page 69\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai",
+      "Source: large_policy.pdf, Page\/Section: Page 105\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai",
+      "Source: large_policy.pdf, Page\/Section: Page 129\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai",
+      "Source: large_policy.pdf, Page\/Section: Page 141\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai"
+    ],
+    "response":"Employees should notify the Health and Safety Officer if they are unexpectedly absent.",
+    "reference":"Employees should notify their reporting manager as soon as possible.",
+    "faithfulness":0.0,
+    "answer_relevancy":0.8692481261,
+    "context_precision":0.5833333333,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What are the regular office working hours?",
+    "retrieved_contexts":[
+      "Source: day2_policy.pdf, Page\/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page\/Section: Page 16\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page\/Section: Page 88\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page\/Section: Page 100\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page\/Section: Page 136\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to"
+    ],
+    "response":"9:00 AM to 5:00 PM, Monday through Friday, unless a different schedule has been approved. Employees should be ready to begin work at the scheduled start time and should notify their manager if they expect to be late.",
+    "reference":"Regular office working hours are 9 AM to 5 PM, Monday through Friday.",
+    "faithfulness":0.8,
+    "answer_relevancy":0.6555964332,
+    "context_precision":1.0,
+    "context_recall":1.0
+  },
+  {
+    "user_input":"What should an employee do if they expect to arrive late?",
+    "retrieved_contexts":[
+      "Source: large_policy.pdf, Page\/Section: Page 16\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 40\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 76\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 100\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4",
+      "Source: large_policy.pdf, Page\/Section: Page 112\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook \u2022 Page 4"
+    ],
+    "response":"An employee should notify their manager if they expect to be late or absent.",
+    "reference":"The employee should notify their manager if they expect to be late.",
+    "faithfulness":1.0,
+    "answer_relevancy":0.9180272333,
+    "context_precision":1.0,
+    "context_recall":1.0
+  }
+]

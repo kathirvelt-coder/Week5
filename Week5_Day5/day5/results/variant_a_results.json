@@ -1,0 +1,767 @@
+[
+  {
+    "question": "How many casual leave days are employees entitled to per year?",
+    "answer": "12 casual leave days per calendar year.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page/Section: Page 15\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page/Section: Page 27\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page/Section: Page 39\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page/Section: Page 51\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns"
+    ],
+    "ground_truth": "Employees are entitled to 12 casual leave days per year.",
+    "source": "large_policy.pdf",
+    "page": "3",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 3"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 15"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 27"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 39"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 51"
+      }
+    ],
+    "response_time_seconds": 48.2721
+  },
+  {
+    "question": "What is the maximum number of consecutive casual leave days allowed?",
+    "answer": "Five",
+    "contexts": [
+      "Source: day1_policy.pdf, Page/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page/Section: Page 3\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page/Section: Page 15\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page/Section: Page 27\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns",
+      "Source: large_policy.pdf, Page/Section: Page 51\nLeave Policy\nEligible employees receive 12 casual leave days per calendar year. Casual leave is intended for\nshort personal needs and unexpected circumstances.\nAn employee may use up to five consecutive casual leave days in a single application. Requests\ns"
+    ],
+    "ground_truth": "Employees can take a maximum of 5 consecutive casual leave days per application.",
+    "source": "large_policy.pdf",
+    "page": "3",
+    "sources": [
+      {
+        "file_name": "day1_policy.pdf",
+        "page_or_section": "Page 3"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 3"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 15"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 27"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 51"
+      }
+    ],
+    "response_time_seconds": 26.3714
+  },
+  {
+    "question": "Whom should employees notify if they are unexpectedly absent?",
+    "answer": "Employees should notify the Health and Safety Officer if they are unexpectedly absent.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 21\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai",
+      "Source: large_policy.pdf, Page/Section: Page 69\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai",
+      "Source: large_policy.pdf, Page/Section: Page 105\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai",
+      "Source: large_policy.pdf, Page/Section: Page 129\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai",
+      "Source: large_policy.pdf, Page/Section: Page 141\nHealth and Safety\nEmployees should follow workplace safety instructions and report hazards, accidents, or unsafe\nconditions without delay.\nWork areas should be kept clean and free from avoidable obstructions. Emergency exits and\nsafety equipment must remai"
+    ],
+    "ground_truth": "Employees should notify their reporting manager as soon as possible.",
+    "source": "large_policy.pdf",
+    "page": "3",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 21"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 69"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 105"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 129"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 141"
+      }
+    ],
+    "response_time_seconds": 35.9682
+  },
+  {
+    "question": "What are the regular office working hours?",
+    "answer": "9:00 AM to 5:00 PM, Monday through Friday, unless a different schedule has been approved. Employees should be ready to begin work at the scheduled start time and should notify their manager if they expect to be late.",
+    "contexts": [
+      "Source: day2_policy.pdf, Page/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page/Section: Page 16\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page/Section: Page 88\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page/Section: Page 100\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page/Section: Page 136\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to"
+    ],
+    "ground_truth": "Regular office working hours are 9 AM to 5 PM, Monday through Friday.",
+    "source": "large_policy.pdf",
+    "page": "4",
+    "sources": [
+      {
+        "file_name": "day2_policy.pdf",
+        "page_or_section": "Page 4"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 16"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 88"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 100"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 136"
+      }
+    ],
+    "response_time_seconds": 50.9504
+  },
+  {
+    "question": "What should an employee do if they expect to arrive late?",
+    "answer": "An employee should notify their manager if they expect to be late or absent.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 16\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 40\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 76\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 100\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 112\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4"
+    ],
+    "ground_truth": "The employee should notify their manager if they expect to be late.",
+    "source": "large_policy.pdf",
+    "page": "4",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 16"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 40"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 76"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 100"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 112"
+      }
+    ],
+    "response_time_seconds": 28.155
+  },
+  {
+    "question": "Can an employee record attendance on behalf of another person?",
+    "answer": "I don't know.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 4\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 40\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 88\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 160\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 196\nand should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4"
+    ],
+    "ground_truth": "No. Employees must not record attendance on behalf of another person.",
+    "source": "large_policy.pdf",
+    "page": "4",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 4"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 40"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 88"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 160"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 196"
+      }
+    ],
+    "response_time_seconds": 28.4145
+  },
+  {
+    "question": "What types of workplace behavior are unacceptable?",
+    "answer": "Harassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.",
+    "contexts": [
+      "Source: day2_policy.pdf, Page/Section: Page 5\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o",
+      "Source: large_policy.pdf, Page/Section: Page 53\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o",
+      "Source: large_policy.pdf, Page/Section: Page 113\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o",
+      "Source: large_policy.pdf, Page/Section: Page 125\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o",
+      "Source: large_policy.pdf, Page/Section: Page 137\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o"
+    ],
+    "ground_truth": "Harassment, bullying, discrimination, intimidation, and threatening behavior are unacceptable.",
+    "source": "large_policy.pdf",
+    "page": "5",
+    "sources": [
+      {
+        "file_name": "day2_policy.pdf",
+        "page_or_section": "Page 5"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 53"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 113"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 125"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 137"
+      }
+    ],
+    "response_time_seconds": 32.3323
+  },
+  {
+    "question": "Whom can employees contact to report workplace harassment?",
+    "answer": "A manager",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 17\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o",
+      "Source: large_policy.pdf, Page/Section: Page 101\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o",
+      "Source: large_policy.pdf, Page/Section: Page 113\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o",
+      "Source: large_policy.pdf, Page/Section: Page 125\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o",
+      "Source: large_policy.pdf, Page/Section: Page 137\nWorkplace Conduct\nAll employees must treat colleagues, customers, suppliers, and visitors with courtesy and respect.\nHarassment, bullying, discrimination, intimidation, and threatening behavior are not acceptable.\nConcerns should be reported to a manager o"
+    ],
+    "ground_truth": "Employees can report workplace harassment to their manager or HR.",
+    "source": "large_policy.pdf",
+    "page": "5",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 17"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 101"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 113"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 125"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 137"
+      }
+    ],
+    "response_time_seconds": 27.7153
+  },
+  {
+    "question": "Should employees share their passwords with colleagues?",
+    "answer": "I don't know.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected se",
+      "Source: large_policy.pdf, Page/Section: Page 66\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected se",
+      "Source: large_policy.pdf, Page/Section: Page 90\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected se",
+      "Source: large_policy.pdf, Page/Section: Page 114\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected se",
+      "Source: large_policy.pdf, Page/Section: Page 126\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected se"
+    ],
+    "ground_truth": "No. Employees must not share their passwords.",
+    "source": "large_policy.pdf",
+    "page": "6",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 6"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 66"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 90"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 114"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 126"
+      }
+    ],
+    "response_time_seconds": 26.2737
+  },
+  {
+    "question": "What should employees do when leaving their devices unattended?",
+    "answer": "Employees should leave their devices unattended and report suspected security incidents promptly. Company information should only be accessed for legitimate work purposes and shared only with authorized recipients.",
+    "contexts": [
+      "Source: day2_policy.pdf, Page/Section: Page 6\nk devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 18\nk devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 30\nk devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 42\nk devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 54\nk devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6"
+    ],
+    "ground_truth": "Employees should lock unattended devices.",
+    "source": "large_policy.pdf",
+    "page": "6",
+    "sources": [
+      {
+        "file_name": "day2_policy.pdf",
+        "page_or_section": "Page 6"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 18"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 30"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 42"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 54"
+      }
+    ],
+    "response_time_seconds": 27.7996
+  },
+  {
+    "question": "What is the company's official annual bonus percentage?",
+    "answer": "I don't know.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 1\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support",
+      "Source: large_policy.pdf, Page/Section: Page 37\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support",
+      "Source: large_policy.pdf, Page/Section: Page 97\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support",
+      "Source: large_policy.pdf, Page/Section: Page 109\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support",
+      "Source: large_policy.pdf, Page/Section: Page 145\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support"
+    ],
+    "ground_truth": "I don't know",
+    "source": "not_in_corpus",
+    "page": "N/A",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 1"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 37"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 97"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 109"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 145"
+      }
+    ],
+    "response_time_seconds": 26.4083
+  },
+  {
+    "question": "What is the exact company office street address?",
+    "answer": "I don't know.",
+    "contexts": [
+      "Source: day2_policy.pdf, Page/Section: Page 1\nall employees.\nThe policy is designed to support a safe, respectful, consistent, and productive working\nenvironment. Employees should read the handbook and ask their manager or Human Resources\nwhen clarification is needed.\nThe organization may update this",
+      "Source: large_policy.pdf, Page/Section: Page 13\nall employees.\nThe policy is designed to support a safe, respectful, consistent, and productive working\nenvironment. Employees should read the handbook and ask their manager or Human Resources\nwhen clarification is needed.\nThe organization may update this",
+      "Source: large_policy.pdf, Page/Section: Page 49\nall employees.\nThe policy is designed to support a safe, respectful, consistent, and productive working\nenvironment. Employees should read the handbook and ask their manager or Human Resources\nwhen clarification is needed.\nThe organization may update this",
+      "Source: large_policy.pdf, Page/Section: Page 61\nall employees.\nThe policy is designed to support a safe, respectful, consistent, and productive working\nenvironment. Employees should read the handbook and ask their manager or Human Resources\nwhen clarification is needed.\nThe organization may update this",
+      "Source: large_policy.pdf, Page/Section: Page 97\nall employees.\nThe policy is designed to support a safe, respectful, consistent, and productive working\nenvironment. Employees should read the handbook and ask their manager or Human Resources\nwhen clarification is needed.\nThe organization may update this"
+    ],
+    "ground_truth": "I don't know",
+    "source": "not_in_corpus",
+    "page": "N/A",
+    "sources": [
+      {
+        "file_name": "day2_policy.pdf",
+        "page_or_section": "Page 1"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 13"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 49"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 61"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 97"
+      }
+    ],
+    "response_time_seconds": 26.6851
+  },
+  {
+    "question": "How many paid festival holidays are provided each year?",
+    "answer": "I don't know.",
+    "contexts": [
+      "Source: day1_policy.pdf, Page/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: day2_policy.pdf, Page/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page/Section: Page 16\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page/Section: Page 28\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to",
+      "Source: large_policy.pdf, Page/Section: Page 52\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to"
+    ],
+    "ground_truth": "I don't know",
+    "source": "not_in_corpus",
+    "page": "N/A",
+    "sources": [
+      {
+        "file_name": "day1_policy.pdf",
+        "page_or_section": "Page 4"
+      },
+      {
+        "file_name": "day2_policy.pdf",
+        "page_or_section": "Page 4"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 16"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 28"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 52"
+      }
+    ],
+    "response_time_seconds": 33.6257
+  },
+  {
+    "question": "What is the company's official employee promotion percentage?",
+    "answer": "I don't know.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 1\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support",
+      "Source: large_policy.pdf, Page/Section: Page 49\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support",
+      "Source: large_policy.pdf, Page/Section: Page 97\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support",
+      "Source: large_policy.pdf, Page/Section: Page 121\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support",
+      "Source: large_policy.pdf, Page/Section: Page 145\nEmployee Policy Handbook\nSample digital PDF for Week 5 – Day 1 extraction practice\nIntroduction\nThis employee policy handbook explains the workplace standards, procedures, and\nresponsibilities that apply to all employees.\nThe policy is designed to support"
+    ],
+    "ground_truth": "I don't know",
+    "source": "not_in_corpus",
+    "page": "N/A",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 1"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 49"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 97"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 121"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 145"
+      }
+    ],
+    "response_time_seconds": 21.0209
+  },
+  {
+    "question": "What is the exact retirement age specified by the company?",
+    "answer": "I don't know.",
+    "contexts": [
+      "Source: day1_policy.pdf, Page/Section: Page 3\nn as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook • Page 3",
+      "Source: large_policy.pdf, Page/Section: Page 3\nn as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook • Page 3",
+      "Source: large_policy.pdf, Page/Section: Page 63\nn as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook • Page 3",
+      "Source: large_policy.pdf, Page/Section: Page 87\nn as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook • Page 3",
+      "Source: large_policy.pdf, Page/Section: Page 111\nn as\nreasonably practical and complete the required leave request after returning.\nSample Policy Handbook • Page 3"
+    ],
+    "ground_truth": "I don't know",
+    "source": "not_in_corpus",
+    "page": "N/A",
+    "sources": [
+      {
+        "file_name": "day1_policy.pdf",
+        "page_or_section": "Page 3"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 3"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 63"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 87"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 111"
+      }
+    ],
+    "response_time_seconds": 15.0829
+  },
+  {
+    "question": "What is the designation of employee Arun Kumar?",
+    "answer": "Arun Kumar is a Software Engineer.",
+    "contexts": [
+      "{\"emp_id\": \"101\", \"name\": \"Arun Kumar\", \"department\": \"IT\", \"designation\": \"Software Engineer\", \"salary\": \"45000\", \"joining_date\": \"2023-01-15\"}"
+    ],
+    "ground_truth": "Arun Kumar is a Software Engineer.",
+    "source": "employees.csv",
+    "page": "N/A",
+    "sources": [
+      "employees.csv"
+    ],
+    "response_time_seconds": 0.0602
+  },
+  {
+    "question": "Which department does Priya Sharma work in?",
+    "answer": "Priya Sharma works in the HR department.",
+    "contexts": [
+      "{\"emp_id\": \"102\", \"name\": \"Priya Sharma\", \"department\": \"HR\", \"designation\": \"HR Executive\", \"salary\": \"38000\", \"joining_date\": \"2022-06-10\"}"
+    ],
+    "ground_truth": "Priya Sharma works in the HR department.",
+    "source": "employees.csv",
+    "page": "N/A",
+    "sources": [
+      "employees.csv"
+    ],
+    "response_time_seconds": 0.0012
+  },
+  {
+    "question": "What is the salary of Divya Nair?",
+    "answer": "Divya Nair's salary is 65000.",
+    "contexts": [
+      "{\"emp_id\": \"104\", \"name\": \"Divya Nair\", \"department\": \"IT\", \"designation\": \"Senior Developer\", \"salary\": \"65000\", \"joining_date\": \"2020-03-12\"}"
+    ],
+    "ground_truth": "Divya Nair's salary is 65000.",
+    "source": "employees.csv",
+    "page": "N/A",
+    "sources": [
+      "employees.csv"
+    ],
+    "response_time_seconds": 0.001
+  },
+  {
+    "question": "Who is the Finance department's Financial Analyst?",
+    "answer": "Suresh Babu is the Financial Analyst in the Finance department.",
+    "contexts": [
+      "{\"emp_id\": \"107\", \"name\": \"Suresh Babu\", \"department\": \"Finance\", \"designation\": \"Financial Analyst\", \"salary\": \"50000\", \"joining_date\": \"2022-11-05\"}"
+    ],
+    "ground_truth": "Suresh Babu is the Financial Analyst in the Finance department.",
+    "source": "employees.csv",
+    "page": "N/A",
+    "sources": [
+      "employees.csv"
+    ],
+    "response_time_seconds": 0.001
+  },
+  {
+    "question": "How many employees belong to the IT department?",
+    "answer": "There are 4 employees in the IT department.",
+    "contexts": [
+      "[{\"emp_id\": \"101\", \"name\": \"Arun Kumar\", \"department\": \"IT\", \"designation\": \"Software Engineer\", \"salary\": \"45000\", \"joining_date\": \"2023-01-15\"}, {\"emp_id\": \"104\", \"name\": \"Divya Nair\", \"department\": \"IT\", \"designation\": \"Senior Developer\", \"salary\": \"65000\", \"joining_date\": \"2020-03-12\"}, {\"emp_id\": \"108\", \"name\": \"Nisha Patel\", \"department\": \"IT\", \"designation\": \"Data Analyst\", \"salary\": \"48000\", \"joining_date\": \"2023-08-21\"}, {\"emp_id\": \"110\", \"name\": \"Anitha Rao\", \"department\": \"IT\", \"designation\": \"QA Engineer\", \"salary\": \"44000\", \"joining_date\": \"2024-01-11\"}]"
+    ],
+    "ground_truth": "There are 4 employees in the IT department.",
+    "source": "employees.csv",
+    "page": "N/A",
+    "sources": [
+      "employees.csv"
+    ],
+    "response_time_seconds": 0.0012
+  },
+  {
+    "question": "How many casual leave days does employee 101 have remaining?",
+    "answer": "Employee 101 has 8 casual leave days remaining.",
+    "contexts": [
+      "{\"leave_id\": \"1\", \"emp_id\": \"101\", \"leave_type\": \"Casual Leave\", \"total_days\": \"12\", \"used_days\": \"4\", \"remaining_days\": \"8\", \"status\": \"Approved\"}"
+    ],
+    "ground_truth": "Employee 101 has 8 casual leave days remaining.",
+    "source": "leaves.csv",
+    "page": "N/A",
+    "sources": [
+      "leaves.csv"
+    ],
+    "response_time_seconds": 0.0232
+  },
+  {
+    "question": "How many annual leave days does employee 104 have remaining?",
+    "answer": "Employee 104 has 10 annual leave days remaining.",
+    "contexts": [
+      "{\"leave_id\": \"4\", \"emp_id\": \"104\", \"leave_type\": \"Annual Leave\", \"total_days\": \"15\", \"used_days\": \"5\", \"remaining_days\": \"10\", \"status\": \"Approved\"}"
+    ],
+    "ground_truth": "Employee 104 has 10 annual leave days remaining.",
+    "source": "leaves.csv",
+    "page": "N/A",
+    "sources": [
+      "leaves.csv"
+    ],
+    "response_time_seconds": 0.001
+  },
+  {
+    "question": "How many sick leave days does employee 110 have remaining?",
+    "answer": "Employee 110 has 8 sick leave days remaining.",
+    "contexts": [
+      "{\"leave_id\": \"10\", \"emp_id\": \"110\", \"leave_type\": \"Sick Leave\", \"total_days\": \"10\", \"used_days\": \"2\", \"remaining_days\": \"8\", \"status\": \"Approved\"}"
+    ],
+    "ground_truth": "Employee 110 has 8 sick leave days remaining.",
+    "source": "leaves.csv",
+    "page": "N/A",
+    "sources": [
+      "leaves.csv"
+    ],
+    "response_time_seconds": 0.001
+  },
+  {
+    "question": "How many employees work in the Finance department?",
+    "answer": "There are 2 employees in the Finance department.",
+    "contexts": [
+      "{\"success\": true, \"department\": \"Finance\", \"employee_count\": 2}"
+    ],
+    "ground_truth": "There are 2 employees in the Finance department.",
+    "source": "count_employees",
+    "page": "N/A",
+    "sources": [
+      "count_employees"
+    ],
+    "response_time_seconds": 0.0013
+  },
+  {
+    "question": "How many employees work in the HR department?",
+    "answer": "There are 2 employees in the HR department.",
+    "contexts": [
+      "{\"success\": true, \"department\": \"HR\", \"employee_count\": 2}"
+    ],
+    "ground_truth": "There are 2 employees in the HR department.",
+    "source": "count_employees",
+    "page": "N/A",
+    "sources": [
+      "count_employees"
+    ],
+    "response_time_seconds": 0.0002
+  },
+  {
+    "question": "How many employees work in the Sales department?",
+    "answer": "There are 2 employees in the Sales department.",
+    "contexts": [
+      "{\"success\": true, \"department\": \"Sales\", \"employee_count\": 2}"
+    ],
+    "ground_truth": "There are 2 employees in the Sales department.",
+    "source": "count_employees",
+    "page": "N/A",
+    "sources": [
+      "count_employees"
+    ],
+    "response_time_seconds": 0.0001
+  },
+  {
+    "question": "What is employee 101's remaining casual leave balance?",
+    "answer": "Employee 101 has 8 casual leave days remaining.",
+    "contexts": [
+      "{\"success\": true, \"employee_name\": \"Arun Kumar\", \"emp_id\": 101, \"leave_details\": [{\"leave_id\": 1, \"emp_id\": 101, \"leave_type\": \"Casual Leave\", \"total_days\": 12, \"used_days\": 4, \"remaining_days\": 8}]}"
+    ],
+    "ground_truth": "Employee 101 has 8 casual leave days remaining.",
+    "source": "get_leave_balance",
+    "page": "N/A",
+    "sources": [
+      "get_leave_balance"
+    ],
+    "response_time_seconds": 0.0014
+  },
+  {
+    "question": "What is employee 104's remaining annual leave balance?",
+    "answer": "Employee 104 has 10 annual leave days remaining.",
+    "contexts": [
+      "{\"success\": true, \"employee_name\": \"Divya Nair\", \"emp_id\": 104, \"leave_details\": [{\"leave_id\": 4, \"emp_id\": 104, \"leave_type\": \"Annual Leave\", \"total_days\": 15, \"used_days\": 5, \"remaining_days\": 10}]}"
+    ],
+    "ground_truth": "Employee 104 has 10 annual leave days remaining.",
+    "source": "get_leave_balance",
+    "page": "N/A",
+    "sources": [
+      "get_leave_balance"
+    ],
+    "response_time_seconds": 0.0002
+  },
+  {
+    "question": "What is Arun Kumar's net salary for November 2026?",
+    "answer": "Arun Kumar's net salary for November 2026 is 42000.",
+    "contexts": [
+      "{\"success\": true, \"payslip\": {\"emp_id\": 101, \"month\": \"November 2026\", \"basic_salary\": 45000, \"deductions\": 3000, \"net_salary\": 42000}}"
+    ],
+    "ground_truth": "Arun Kumar's net salary for November 2026 is 42000.",
+    "source": "get_payslip",
+    "page": "N/A",
+    "sources": [
+      "get_payslip"
+    ],
+    "response_time_seconds": 0.0003
+  },
+  {
+    "question": "What is Divya Nair's net salary for November 2026?",
+    "answer": "Divya Nair's net salary for November 2026 is 60000.",
+    "contexts": [
+      "{\"success\": true, \"payslip\": {\"emp_id\": 104, \"month\": \"November 2026\", \"basic_salary\": 65000, \"deductions\": 5000, \"net_salary\": 60000}}"
+    ],
+    "ground_truth": "Divya Nair's net salary for November 2026 is 60000.",
+    "source": "get_payslip",
+    "page": "N/A",
+    "sources": [
+      "get_payslip"
+    ],
+    "response_time_seconds": 0.0003
+  }
+]

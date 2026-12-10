@@ -1,0 +1,17 @@
+
+{"question":"How many casual leave days does an eligible employee receive each calendar year?","ground_truth":"Eligible employees receive 12 casual leave days per calendar year.","source":"day1_policy.pdf, Page 3","answerable":true}
+{"question":"What is the maximum number of consecutive casual leave days allowed in one application?","ground_truth":"An employee may use up to five consecutive casual leave days in a single application.","source":"day1_policy.pdf, Page 3","answerable":true}
+{"question":"Who should an employee inform about an unexpected absence?","ground_truth":"The employee should inform the reporting manager as soon as reasonably practical.","source":"day1_policy.pdf, Page 3","answerable":true}
+{"question":"What are the standard office working hours?","ground_truth":"The standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a different schedule has been approved.","source":"day1_policy.pdf, Page 4","answerable":true}
+{"question":"Can an employee record attendance on behalf of another person?","ground_truth":"No. Employees should not record attendance on behalf of another person.","source":"day1_policy.pdf, Page 4","answerable":true}
+{"question":"How should employees report harassment or bullying concerns?","ground_truth":"Concerns should be reported to a manager or Human Resources.","source":"day1_policy.pdf, Page 5","answerable":true}
+{"question":"Are employees allowed to share their passwords with colleagues?","ground_truth":"No. Passwords must not be shared.","source":"day1_policy.pdf, Page 6","answerable":true}
+{"question":"What should an employee do if a company laptop is lost or damaged?","ground_truth":"Loss or damage to company equipment should be reported promptly.","source":"day1_policy.pdf, Page 7","answerable":true}
+{"question":"Who must approve a remote work arrangement?","ground_truth":"Remote work arrangements must be approved by the employee's manager.","source":"day1_policy.pdf, Page 8","answerable":true}
+{"question":"What should employees do when they notice a workplace safety hazard?","ground_truth":"Employees should report hazards, accidents, or unsafe conditions without delay.","source":"day1_policy.pdf, Page 9","answerable":true}
+{"question":"What is the purpose of performance feedback?","ground_truth":"Performance feedback should be specific, respectful, and focused on work outcomes and practical improvement.","source":"day1_policy.pdf, Page 10","answerable":true}
+{"question":"When should business travel be approved?","ground_truth":"Business travel must be approved before bookings are made, except where an emergency process applies.","source":"day1_policy.pdf, Page 11","answerable":true}
+{"question":"How many days of paid maternity leave does the handbook provide?","ground_truth":"The handbook does not provide information about maternity leave duration.","source":"Not available in the source documents","answerable":false}
+{"question":"On which date is the monthly salary paid?","ground_truth":"The handbook does not specify a monthly salary payment date.","source":"Not available in the source documents","answerable":false}
+{"question":"How long is the employee probation period?","ground_truth":"The handbook does not specify an employee probation period.","source":"Not available in the source documents","answerable":false}
+

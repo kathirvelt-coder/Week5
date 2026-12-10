@@ -1,0 +1,119 @@
+[
+  {
+    "question_number": 6,
+    "question": "Can an employee record attendance on behalf of another person?",
+    "answer": "Employees should not record attendance on behalf of another person.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 76\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 88\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: day1_policy.pdf, Page/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: day2_policy.pdf, Page/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4",
+      "Source: large_policy.pdf, Page/Section: Page 4\nAttendance\nThe standard office working hours are 9:00 AM to 5:00 PM, Monday through Friday, unless a\ndifferent schedule has been approved.\nEmployees should be ready to begin work at the scheduled start time and should notify their\nmanager if they expect to be late or absent.\nAttendance records must be accurate. Employees should not record attendance on behalf of\nanother person.\nSample Policy Handbook • Page 4"
+    ],
+    "ground_truth": "No. Employees must not record attendance on behalf of another person.",
+    "source": "large_policy.pdf",
+    "page": "4",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 76"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 88"
+      },
+      {
+        "file_name": "day1_policy.pdf",
+        "page_or_section": "Page 4"
+      },
+      {
+        "file_name": "day2_policy.pdf",
+        "page_or_section": "Page 4"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 4"
+      }
+    ],
+    "response_time_seconds": 47.6685,
+    "prompt_version": "improved_generation_prompt"
+  },
+  {
+    "question_number": 9,
+    "question": "Should employees share their passwords with colleagues?",
+    "answer": "Employees should not share their passwords.",
+    "contexts": [
+      "Source: large_policy.pdf, Page/Section: Page 18\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 78\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 126\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 138\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 150\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6"
+    ],
+    "ground_truth": "No. Employees must not share their passwords.",
+    "source": "large_policy.pdf",
+    "page": "6",
+    "sources": [
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 18"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 78"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 126"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 138"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 150"
+      }
+    ],
+    "response_time_seconds": 21.5178,
+    "prompt_version": "improved_generation_prompt"
+  },
+  {
+    "question_number": 10,
+    "question": "What should employees do when leaving their devices unattended?",
+    "answer": "Employees should use approved systems, lock devices when unattended, and report suspected security incidents promptly.",
+    "contexts": [
+      "Source: day1_policy.pdf, Page/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: day2_policy.pdf, Page/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 6\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 18\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6",
+      "Source: large_policy.pdf, Page/Section: Page 30\nInformation Security\nEmployees must protect confidential business information, customer records, credentials, and\ninternal documents.\nPasswords must not be shared. Employees should use approved systems, lock devices when\nunattended, and report suspected security incidents promptly.\nCompany information should only be accessed for legitimate work purposes and shared only with\nauthorized recipients.\nSample Policy Handbook • Page 6"
+    ],
+    "ground_truth": "Employees should lock unattended devices.",
+    "source": "large_policy.pdf",
+    "page": "6",
+    "sources": [
+      {
+        "file_name": "day1_policy.pdf",
+        "page_or_section": "Page 6"
+      },
+      {
+        "file_name": "day2_policy.pdf",
+        "page_or_section": "Page 6"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 6"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 18"
+      },
+      {
+        "file_name": "large_policy.pdf",
+        "page_or_section": "Page 30"
+      }
+    ],
+    "response_time_seconds": 22.5,
+    "prompt_version": "improved_generation_prompt"
+  }
+]

@@ -1,0 +1,156 @@
+{
+    "evaluation_role": "hr",
+    "total_questions": 10,
+    "best_hybrid_weight": 0.5,
+    "comparison": {
+        "BM25": {
+            "hits": 5,
+            "total": 10,
+            "hit_rate_percent": 50.0
+        },
+        "Vector": {
+            "hits": 5,
+            "total": 10,
+            "hit_rate_percent": 50.0
+        },
+        "Hybrid": {
+            "hits": 6,
+            "total": 10,
+            "hit_rate_percent": 60.0
+        },
+        "Hybrid + Reranker": {
+            "hits": 6,
+            "total": 10,
+            "hit_rate_percent": 60.0
+        }
+    },
+    "hybrid_weights": {
+        "0.25": {
+            "hits": 5,
+            "total": 10,
+            "hit_rate_percent": 50.0
+        },
+        "0.5": {
+            "hits": 6,
+            "total": 10,
+            "hit_rate_percent": 60.0
+        },
+        "0.75": {
+            "hits": 5,
+            "total": 10,
+            "hit_rate_percent": 50.0
+        }
+    },
+    "question_details": [
+        {
+            "question": "How many casual leave days are provided annually?",
+            "expected": "12 casual leave days",
+            "bm25_hit": true,
+            "vector_hit": true,
+            "hybrid": {
+                "0.25": true,
+                "0.5": true,
+                "0.75": true
+            }
+        },
+        {
+            "question": "What are the standard office working hours?",
+            "expected": "9:00 AM to 5:00 PM",
+            "bm25_hit": true,
+            "vector_hit": true,
+            "hybrid": {
+                "0.25": true,
+                "0.5": true,
+                "0.75": true
+            }
+        },
+        {
+            "question": "What is the maximum consecutive casual leave allowed?",
+            "expected": "five consecutive casual leave days",
+            "bm25_hit": true,
+            "vector_hit": false,
+            "hybrid": {
+                "0.25": false,
+                "0.5": true,
+                "0.75": true
+            }
+        },
+        {
+            "question": "Who is employee ID 101?",
+            "expected": "Arun Kumar",
+            "bm25_hit": false,
+            "vector_hit": false,
+            "hybrid": {
+                "0.25": false,
+                "0.5": false,
+                "0.75": false
+            }
+        },
+        {
+            "question": "How many casual leave days remain for employee 101?",
+            "expected": "Remaining Days: 8",
+            "bm25_hit": false,
+            "vector_hit": false,
+            "hybrid": {
+                "0.25": false,
+                "0.5": false,
+                "0.75": false
+            }
+        },
+        {
+            "question": "Which department does Priya Sharma work in?",
+            "expected": "Department: HR",
+            "bm25_hit": true,
+            "vector_hit": true,
+            "hybrid": {
+                "0.25": true,
+                "0.5": true,
+                "0.75": true
+            }
+        },
+        {
+            "question": "What is the password-sharing rule?",
+            "expected": "Passwords must not be shared",
+            "bm25_hit": false,
+            "vector_hit": true,
+            "hybrid": {
+                "0.25": true,
+                "0.5": true,
+                "0.75": false
+            }
+        },
+        {
+            "question": "Who must approve remote work arrangements?",
+            "expected": "approved by the employee's manager",
+            "bm25_hit": true,
+            "vector_hit": true,
+            "hybrid": {
+                "0.25": true,
+                "0.5": true,
+                "0.75": true
+            }
+        },
+        {
+            "question": "What is employee 104's designation?",
+            "expected": "Senior Developer",
+            "bm25_hit": false,
+            "vector_hit": false,
+            "hybrid": {
+                "0.25": false,
+                "0.5": false,
+                "0.75": false
+            }
+        },
+        {
+            "question": "How many annual leave days remain for employee 108?",
+            "expected": "Remaining Days: 8",
+            "bm25_hit": false,
+            "vector_hit": false,
+            "hybrid": {
+                "0.25": false,
+                "0.5": false,
+                "0.75": false
+            }
+        }
+    ]
+}

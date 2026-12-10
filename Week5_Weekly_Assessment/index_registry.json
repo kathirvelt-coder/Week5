@@ -1,0 +1,94 @@
+{
+    "data/policies/day1_policy.pdf": {
+        "hash": "0d2d9510b99d6dd1d164c85a541cd542bc3165eccd21045f59f7c0c155091aa8",
+        "file_name": "day1_policy.pdf",
+        "file_path": "data/policies/day1_policy.pdf",
+        "pages": 12,
+        "chunk_ids": [
+            "b1f067d43594_0d2d9510b99d_0",
+            "b1f067d43594_0d2d9510b99d_1",
+            "b1f067d43594_0d2d9510b99d_2",
+            "b1f067d43594_0d2d9510b99d_3",
+            "b1f067d43594_0d2d9510b99d_4",
+            "b1f067d43594_0d2d9510b99d_5",
+            "b1f067d43594_0d2d9510b99d_6",
+            "b1f067d43594_0d2d9510b99d_7",
+            "b1f067d43594_0d2d9510b99d_8",
+            "b1f067d43594_0d2d9510b99d_9",
+            "b1f067d43594_0d2d9510b99d_10",
+            "b1f067d43594_0d2d9510b99d_11"
+        ],
+        "allowed_roles": [
+            "Employee",
+            "HR"
+        ],
+        "created_date": "2026-12-10T12:02:42.834725+00:00",
+        "last_synced_at": "2026-12-10T12:02:42.834725+00:00"
+    },
+    "data/policies/scanned_policy.pdf": {
+        "hash": "f8672ec52ca192f179816453cadcb3acabd343643a243062a6e362947ed67a9e",
+        "file_name": "scanned_policy.pdf",
+        "file_path": "data/policies/scanned_policy.pdf",
+        "pages": 1,
+        "chunk_ids": [
+            "3063cd7c138d_f8672ec52ca1_0"
+        ],
+        "allowed_roles": [
+            "Employee",
+            "HR"
+        ],
+        "created_date": "2026-12-10T12:02:48.399947+00:00",
+        "last_synced_at": "2026-12-10T12:02:48.399947+00:00"
+    },
+    "data/exports/hr_handbook.docx": {
+        "hash": "747827b5a54b57f325a2faae1e23c89398357840335b902b17a1a83ec9d94a93",
+        "file_name": "hr_handbook.docx",
+        "file_path": "data/exports/hr_handbook.docx",
+        "pages": 16,
+        "chunk_ids": [
+            "5f83eb38e3dd_747827b5a54b_0",
+            "5f83eb38e3dd_747827b5a54b_1",
+            "5f83eb38e3dd_747827b5a54b_2",
+            "5f83eb38e3dd_747827b5a54b_3",
+            "5f83eb38e3dd_747827b5a54b_4",
+            "5f83eb38e3dd_747827b5a54b_5",
+            "5f83eb38e3dd_747827b5a54b_6",
+            "5f83eb38e3dd_747827b5a54b_7",
+            "5f83eb38e3dd_747827b5a54b_8",
+            "5f83eb38e3dd_747827b5a54b_9",
+            "5f83eb38e3dd_747827b5a54b_10",
+            "5f83eb38e3dd_747827b5a54b_11",
+            "5f83eb38e3dd_747827b5a54b_12",
+            "5f83eb38e3dd_747827b5a54b_13",
+            "5f83eb38e3dd_747827b5a54b_14",
+            "5f83eb38e3dd_747827b5a54b_15"
+        ],
+        "allowed_roles": [
+            "Employee",
+            "HR"
+        ],
+        "created_date": "2026-12-10T12:02:48.714655+00:00",
+        "last_synced_at": "2026-12-10T12:06:06.426973+00:00"
+    },
+    "data/exports/hr_enterprise_data.xlsx": {
+        "hash": "b7930148e11020a7b60f0ce03d5496c50fcb363229258443cb6cc6051cc5c9e3",
+        "file_name": "hr_enterprise_data.xlsx",
+        "file_path": "data/exports/hr_enterprise_data.xlsx",
+        "pages": 8,
+        "chunk_ids": [
+            "c41e1a3a28ec_b7930148e110_0",
+            "c41e1a3a28ec_b7930148e110_1",
+            "c41e1a3a28ec_b7930148e110_2",
+            "c41e1a3a28ec_b7930148e110_3",
+            "c41e1a3a28ec_b7930148e110_4",
+            "c41e1a3a28ec_b7930148e110_5",
+            "c41e1a3a28ec_b7930148e110_6",
+            "c41e1a3a28ec_b7930148e110_7"
+        ],
+        "allowed_roles": [
+            "HR"
+        ],
+        "created_date": "2026-12-10T12:02:49.839014+00:00",
+        "last_synced_at": "2026-12-10T12:02:49.839014+00:00"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "config_a_top_k": 3,
+    "config_b_top_k": 5,
+    "config_a": {
+        "faithfulness": NaN,
+        "answer_relevancy": 0.20853126112047182,
+        "context_precision": NaN,
+        "context_recall": 0.6666666666666666
+    },
+    "config_b": {
+        "faithfulness": NaN,
+        "answer_relevancy": 0.6363660675917638,
+        "context_precision": NaN,
+        "context_recall": 0.8
+    }
+}
